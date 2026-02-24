@@ -1,0 +1,11 @@
+.client img{
+    max-height: 50px;
+    filter: grayscale(100%);
+}
+.client{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 86%;
+    margin: 20px auto;
+}

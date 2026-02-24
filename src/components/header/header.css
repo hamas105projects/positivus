@@ -1,0 +1,37 @@
+header{
+    max-width: 90%;
+    margin: 10px auto;
+}
+.header-container{
+    display: flex;
+    flex-direction: row;
+}
+.header-qoutes{
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+h1{
+    font-size: 60px;
+}
+p{
+    font-size: 20px;
+    margin-top: -10px;
+}
+header img{
+    width: 600px;
+}
+button{
+    font-size: 20px;
+    color: var(--color-light);
+    background-color: var(--color-dark);
+    padding: 1.4rem 1.3rem;
+    border-radius: 15px;
+    margin-top: -60px;
+}
+button:hover{
+    background-color: var(--color-primary);
+    border: 2px solid var(--color-dark);
+    cursor: pointer;
+    color: var(--color-dark);
+}
